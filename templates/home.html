@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+<h1>Hello Aaron</h1>
+{% for car in results %}
+    <img src="{{ car[6] }}" alt="">
+{% endfor %}
+{% endblock %}
